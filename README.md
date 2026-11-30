@@ -122,6 +122,16 @@ Detalle completo en **[docs/03-verificacion-tecnica.md](docs/03-verificacion-tec
 
 ---
 
+## 🌐 Publicación
+
+| Recurso | Enlace |
+|---|---|
+| Código fuente (GitHub) | https://github.com/MR-H95/tienda-mecato |
+| Aplicación en vivo (Netlify) | https://tienda-mecato.netlify.app |
+| API REST de productos | https://github.com/MR-H95/tienda-mecato-api |
+
+---
+
 ## 📖 Documentación
 
 - [Índice de documentación](docs/README.md)
